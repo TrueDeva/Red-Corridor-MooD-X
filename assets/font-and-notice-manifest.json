@@ -1,0 +1,226 @@
+{
+  "schemaVersion": 1,
+  "retrieved": "2026-09-20",
+  "googleFontsCommit": "e44c4b011a820c2cbe2fd2cfa8052037d7edb571",
+  "juceCommit": "7c9d3783b127263d72bb65fe0a7e2dc8a02a7ac2",
+  "juceVersion": "8.0.13",
+  "fontSourceBase": "https://github.com/google/fonts/tree/e44c4b011a820c2cbe2fd2cfa8052037d7edb571/ofl",
+  "fontSourceFiles": {
+    "Cinzel.ttf": "cinzel/Cinzel[wght].ttf",
+    "CrimsonPro.ttf": "crimsonpro/CrimsonPro[wght].ttf",
+    "CrimsonPro-Italic.ttf": "crimsonpro/CrimsonPro-Italic[wght].ttf",
+    "Fraunces.ttf": "fraunces/Fraunces[SOFT,WONK,opsz,wght].ttf",
+    "Fraunces-Italic.ttf": "fraunces/Fraunces-Italic[SOFT,WONK,opsz,wght].ttf",
+    "ShipporiMincho-Regular.ttf": "shipporimincho/ShipporiMincho-Regular.ttf"
+  },
+  "transformations": "The six upstream font files remain byte-for-byte unmodified with simplified filenames. MooDXInscription-Semibold.ttf and MooDXReading-Semibold.ttf are renamed static weight-600 instances of Cinzel and Crimson Pro; see derivedFonts. License text retains upstream content, with LF line endings and a final newline. PreSonus.txt transcribes the public-domain header notice, excluding decorative comment delimiters.",
+  "derivedFonts": [{
+    "file": "assets/fonts/MooDXInscription-Semibold.ttf",
+    "source": "assets/fonts/Cinzel.ttf",
+    "sourceSha256": "f4d83d34d1f6c741193e4acf4b3dff9531e5a67b6aa65228d00a7db72a4e0f34",
+    "axes": {"wght": 600},
+    "family": "MooDX Inscription",
+    "style": "SemiBold",
+    "tool": "fontTools 4.63.0 (development-only)",
+    "script": "Tools/DeriveWordmarkFont.py",
+    "license": "assets/licenses/cinzel-OFL.txt"
+  }, {
+    "file": "assets/fonts/MooDXReading-Semibold.ttf",
+    "source": "assets/fonts/CrimsonPro.ttf",
+    "sourceSha256": "16aa9fb7300a93637da51fac03a071b2ff08b6bbf65f99c794c25f040b58af6a",
+    "axes": {"wght": 600},
+    "family": "MooDX Reading",
+    "style": "SemiBold",
+    "tool": "fontTools 4.63.0 (development-only)",
+    "script": "Tools/DeriveReadingFont.py",
+    "license": "assets/licenses/crimsonpro-OFL.txt"
+  }],
+  "noticeSources": [
+    {
+      "file": "assets/licenses/cinzel-OFL.txt",
+      "source": "https://raw.githubusercontent.com/google/fonts/e44c4b011a820c2cbe2fd2cfa8052037d7edb571/ofl/cinzel/OFL.txt"
+    },
+    {
+      "file": "assets/licenses/crimsonpro-OFL.txt",
+      "source": "https://raw.githubusercontent.com/google/fonts/e44c4b011a820c2cbe2fd2cfa8052037d7edb571/ofl/crimsonpro/OFL.txt"
+    },
+    {
+      "file": "assets/licenses/fraunces-OFL.txt",
+      "source": "https://raw.githubusercontent.com/google/fonts/e44c4b011a820c2cbe2fd2cfa8052037d7edb571/ofl/fraunces/OFL.txt"
+    },
+    {
+      "file": "assets/licenses/shipporimincho-OFL.txt",
+      "source": "https://raw.githubusercontent.com/google/fonts/e44c4b011a820c2cbe2fd2cfa8052037d7edb571/ofl/shipporimincho/OFL.txt"
+    },
+    {
+      "file": "assets/licenses/JUCE.txt",
+      "source": "LICENSE.md"
+    },
+    {
+      "file": "assets/licenses/zlib.txt",
+      "source": "modules/juce_core/zip/zlib/LICENSE"
+    },
+    {
+      "file": "assets/licenses/SheenBidi.txt",
+      "source": "modules/juce_graphics/unicode/sheenbidi/LICENSE"
+    },
+    {
+      "file": "assets/licenses/HarfBuzz.txt",
+      "source": "modules/juce_graphics/fonts/harfbuzz/COPYING"
+    },
+    {
+      "file": "assets/licenses/PNG.txt",
+      "source": "modules/juce_graphics/image_formats/pnglib/LICENSE"
+    },
+    {
+      "file": "assets/licenses/JPEG.txt",
+      "source": "modules/juce_graphics/image_formats/jpglib/README"
+    },
+    {
+      "file": "assets/licenses/FLAC.txt",
+      "source": "modules/juce_audio_formats/codecs/flac/Flac Licence.txt"
+    },
+    {
+      "file": "assets/licenses/OggVorbis.txt",
+      "source": "modules/juce_audio_formats/codecs/oggvorbis/Ogg Vorbis Licence.txt"
+    },
+    {
+      "file": "assets/licenses/Vorbis.txt",
+      "source": "modules/juce_audio_formats/codecs/oggvorbis/libvorbis-1.3.7/COPYING"
+    },
+    {
+      "file": "assets/licenses/VST3.txt",
+      "source": "modules/juce_audio_processors_headless/format_types/VST3_SDK/LICENSE.txt"
+    },
+    {
+      "file": "assets/licenses/AGPL-3.0.txt",
+      "source": "https://raw.githubusercontent.com/spdx/license-list-data/main/text/AGPL-3.0-only.txt"
+    },
+    {
+      "file": "assets/licenses/PreSonus.txt",
+      "source": "modules/juce_audio_processors_headless/format_types/pslextensions/ipslviewembedding.h (header notice)"
+    }
+  ],
+  "assets": [
+    {
+      "file": "assets/fonts/MooDXReading-Semibold.ttf",
+      "bytes": 107976,
+      "sha256": "75487fc5fc63d3f3e28fb73e33a47a640e9152e714cd9758555bf39d4526eada"
+    },
+    {
+      "file": "assets/fonts/MooDXInscription-Semibold.ttf",
+      "bytes": 77268,
+      "sha256": "db01a293fbd61f499d930dc9a5fdb369bfb59fd26488ec5e40d9d1d75f2814a1"
+    },
+    {
+      "file": "assets/fonts/Cinzel.ttf",
+      "bytes": 125468,
+      "sha256": "f4d83d34d1f6c741193e4acf4b3dff9531e5a67b6aa65228d00a7db72a4e0f34"
+    },
+    {
+      "file": "assets/fonts/CrimsonPro-Italic.ttf",
+      "bytes": 253176,
+      "sha256": "a74dc11dcf2fbb1452064e42395a40a907ca630b49cff86012223785e52b2559"
+    },
+    {
+      "file": "assets/fonts/CrimsonPro.ttf",
+      "bytes": 246324,
+      "sha256": "16aa9fb7300a93637da51fac03a071b2ff08b6bbf65f99c794c25f040b58af6a"
+    },
+    {
+      "file": "assets/fonts/Fraunces-Italic.ttf",
+      "bytes": 414904,
+      "sha256": "b24448c43702fac4ee856781d461a0dfba8d8e594b6e8e190234b75fed2c0e01"
+    },
+    {
+      "file": "assets/fonts/Fraunces.ttf",
+      "bytes": 360440,
+      "sha256": "177ff6c0f14e5550a3c624247cd1189611d4eb65d000b14944c63d967958abbb"
+    },
+    {
+      "file": "assets/fonts/ShipporiMincho-Regular.ttf",
+      "bytes": 8677284,
+      "sha256": "769b5269f0f9bc6534b352c0e6bd856a566e03ff788f107191c2d835863570b2"
+    },
+    {
+      "file": "assets/licenses/cinzel-OFL.txt",
+      "bytes": 4383,
+      "sha256": "f2b3029aba64c378bf0963b62945eee15e564fe4330b934c8f2eb058282b5e83"
+    },
+    {
+      "file": "assets/licenses/crimsonpro-OFL.txt",
+      "bytes": 4393,
+      "sha256": "1820869bd5baa1c2d88fa87c89eea532cf9442d841008acab720654b7f82823d"
+    },
+    {
+      "file": "assets/licenses/FLAC.txt",
+      "bytes": 2448,
+      "sha256": "123926094aa97c30e346c23a12a453b7063c56e6c414e342dd5ae0fea13bd77d"
+    },
+    {
+      "file": "assets/licenses/fraunces-OFL.txt",
+      "bytes": 4391,
+      "sha256": "bdf4c22802eaf804f998195871c6b8938aac2ac14b2d78a8bd66a6f1eced833b"
+    },
+    {
+      "file": "assets/licenses/HarfBuzz.txt",
+      "bytes": 1971,
+      "sha256": "ba8f810f2455c2f08e2d56bb49b72f37fcf68f1f4fade38977cfd7372050ad64"
+    },
+    {
+      "file": "assets/licenses/JPEG.txt",
+      "bytes": 18719,
+      "sha256": "7c25493a9f64fed34d01445467341bda77bc1cdbeccbe33558659ef173fb9ff2"
+    },
+    {
+      "file": "assets/licenses/JUCE.txt",
+      "bytes": 4971,
+      "sha256": "2633539bb26d244f0966fbc4df59400ea99bdf575fa96291851c1c3ff3456146"
+    },
+    {
+      "file": "assets/licenses/OggVorbis.txt",
+      "bytes": 2477,
+      "sha256": "62d5ce5c59484dc99e462ec8f815bfc76f64a2e4759500c14beaf3772a7d1181"
+    },
+    {
+      "file": "assets/licenses/PNG.txt",
+      "bytes": 5345,
+      "sha256": "bf5e22b9dce8464064ae17a48ea1133c3369ac9e1d80ef9e320e5219aa14ea9b"
+    },
+    {
+      "file": "assets/licenses/PreSonus.txt",
+      "bytes": 386,
+      "sha256": "1f726b446381c9529c4379dfc9bee62a8c6c29e2c5d775dcc1faefc7592a75cc"
+    },
+    {
+      "file": "assets/licenses/SheenBidi.txt",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "file": "assets/licenses/shipporimincho-OFL.txt",
+      "bytes": 4399,
+      "sha256": "41fba056279be5f45ff9a99e44b7b53897b42732f5806d8e666e0ab49ac6bd38"
+    },
+    {
+      "file": "assets/licenses/Vorbis.txt",
+      "bytes": 1470,
+      "sha256": "ec1815db59fcd302846df949d7424876cb2e2dc5ed1606c5fb0b36787b1cf43a"
+    },
+    {
+      "file": "assets/licenses/VST3.txt",
+      "bytes": 1258,
+      "sha256": "0e427e9020861ba2ab9c70b361e562ba72982efebc5990e933cee01b80891639"
+    },
+    {
+      "file": "assets/licenses/zlib.txt",
+      "bytes": 1312,
+      "sha256": "8545e90fe8d2bc6b8b8e9f4caecd2d9215727dbd1c153c7adeedfbaaea51f38b"
+    },
+    {
+      "sha256": "d8a6cc31abc16b6748c7a21f21611f5a1ec33f67d22ca23d7da1c19b95496bee",
+      "file": "assets/licenses/AGPL-3.0.txt",
+      "bytes": 34020
+    }
+  ]
+}

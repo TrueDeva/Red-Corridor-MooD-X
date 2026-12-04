@@ -1,0 +1,16 @@
+{
+  "date": "2026-09-21",
+  "source": "Gehenna2035-V1.ai",
+  "sourceSha256": "a60a429894f303ae4530cd31e8d5df4fdea0f175f84b6fc3dd0bf0035bcdff7d",
+  "authority": "User-supplied Gehenna2035 brand master; user explicitly authorized reuse in MooD-X.",
+  "sourceFormat": "PDF-compatible Illustrator 29.5, one page, 125 filled vector objects, no raster images",
+  "inspection": "Complete V1 and green-outline V2 pages rendered with Poppler and visually compared. V1 selected for its original unoutlined shapes.",
+  "transformation": "Extract drawing objects 0 through 113 (the complete ankh/ring); retain path data and transforms, fit SVG viewBox to their bounds. Exclude lettering, year and two tiny non-black source artifacts. Original AI unchanged. UI recolors black paths to aged brass and scales uniformly.",
+  "script": "Tools/ExtractGehennaAnkh.py",
+  "tool": "PyMuPDF 1.28.2, development-only; not included or linked into the plug-in",
+  "output": "assets/branding/gehenna-ankh.svg",
+  "outputBytes": 66015,
+  "outputSha256": "6e243e868b4f202a3b9f46b6193dae9cd17f929f3134bb7f367eb6a2e61838a5",
+  "vectorPaths": 114,
+  "licenseBoundary": "The original ankh artwork included in MooD-X 1.0 follows the application's AGPL-3.0-only terms. Trademark rights remain with their respective owners. The Illustrator master and unrelated brand assets remain outside the release."
+}

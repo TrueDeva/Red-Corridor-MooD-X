@@ -1,0 +1,32 @@
+<Project Sdk="WixToolset.Sdk/6.0.2">
+  <PropertyGroup>
+    <ProductVersion Condition="'$(ProductVersion)' == ''">1.0.0</ProductVersion>
+    <PluginProductName Condition="'$(PluginProductName)' == ''">Red Corridor MooD-X v$(ProductVersion)</PluginProductName>
+    <ArtifactRoot Condition="'$(ArtifactRoot)' == '' And Exists('$(MSBuildThisFileDirectory)..\20_Local_Workspace')">$(MSBuildThisFileDirectory)..\20_Local_Workspace\artifacts</ArtifactRoot>
+    <ArtifactRoot Condition="'$(ArtifactRoot)' == ''">$(MSBuildThisFileDirectory)..\artifacts</ArtifactRoot>
+    <ReleasePayloadRoot>$(ArtifactRoot)\build\RedCorridorMoodX\RedCorridorMoodX_artefacts\Release</ReleasePayloadRoot>
+    <Vst3Bundle Condition="'$(Vst3Bundle)' == ''">$(ReleasePayloadRoot)\VST3\$(PluginProductName).vst3</Vst3Bundle>
+    <StandaloneDirectory Condition="'$(StandaloneDirectory)' == ''">$(ReleasePayloadRoot)\Standalone</StandaloneDirectory>
+    <OutputType>Package</OutputType>
+    <OutputName>Red-Corridor-MooD-X-$(ProductVersion)-win64</OutputName>
+    <InstallerPlatform>x64</InstallerPlatform>
+    <Cultures>en-US</Cultures>
+    <DefaultCompressionLevel>high</DefaultCompressionLevel>
+    <SuppressPdbOutput>true</SuppressPdbOutput>
+    <!-- ICE61 conflicts with intentional same-version research redeploys;
+         ICE91 is a false positive for this explicitly per-user package. -->
+    <SuppressIces>ICE61;ICE91</SuppressIces>
+    <DefineConstants>ProductVersion=$(ProductVersion);PluginProductName=$(PluginProductName)</DefineConstants>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <BindPath Include="$(Vst3Bundle)">
+      <BindName>Vst3Bundle</BindName>
+    </BindPath>
+    <BindPath Include="$(StandaloneDirectory)">
+      <BindName>StandalonePayload</BindName>
+    </BindPath>
+    <BindVariable Include="WixUILicenseRtf=$(MSBuildThisFileDirectory)Assets\MediaNotice.rtf" />
+    <PackageReference Include="WixToolset.UI.wixext" Version="6.0.2" />
+  </ItemGroup>
+</Project>
