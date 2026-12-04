@@ -1,0 +1,11 @@
+mode,EDT_s,T20_s,T30_s,tail_-80dB_s,display_rule
+Off,,,,0.000,none
+Room,1.158,0.748,0.753,1.104,T30
+Studio A,0.915,0.869,0.894,1.283,T30
+Studio B,1.423,0.917,0.916,1.362,T30
+Studio C,2.548,2.095,2.142,3.125,T30
+Hall,3.239,2.111,2.060,2.810,T30
+Space,6.089,4.298,4.160,5.558,T30
+Echo,155.812,33.388,22.259,29.678,sustained-window-limited
+Delay,4.454,,,0.742,noise-floor-repeat-tail
+Pipe,1.233,1.563,1.667,2.449,T30

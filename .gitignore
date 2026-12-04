@@ -1,0 +1,48 @@
+# Local source media and extracted commercial assets
+.inbox/
+/20_Private_Media/
+source-media/
+extracted/
+local/
+*.chd
+*.iso
+*.bin
+*.cue
+*.img
+DOOMSND.WMD
+DOOMSFX.LCD
+MUSLEV*.LCD
+*.VAG
+*.vag
+
+# Generated research and audition output
+artifacts/
+renders/
+captures/
+*.wav
+*.flac
+*.aif
+*.aiff
+*.ogg
+*.mp3
+*.sf2
+*.sfz
+*.it
+*.xm
+*.s3m
+*.mod
+
+# Build output
+build/
+out/
+bin/
+obj/
+cmake-build-*/
+.vs/
+.vscode/
+*.user
+
+# Platform noise
+.DS_Store
+Thumbs.db
+desktop.ini
